@@ -13,13 +13,3 @@ Browse by category or search across the catalog to compare capabilities, pricing
 The site is available in ten languages, with varying translation coverage for individual entries. Browsing, searching, and comparing are free and do not require signing up.
 
 Visit [Goze.tools](https://goze.tools/) or read our [editorial policy](https://goze.tools/editorial-policy).
-
-
-
-
-
-
-
-
-
-
